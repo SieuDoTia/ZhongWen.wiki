@@ -1,1 +1,1 @@
-Welcome to the ZhongWen wiki!
+欢迎光临来中文trang!
